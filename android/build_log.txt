@@ -1,0 +1,467 @@
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle:compileKotlin UP-TO-DATE
+> Task :gradle:compileJava NO-SOURCE
+> Task :gradle:compileGroovy NO-SOURCE
+> Task :gradle:pluginDescriptors UP-TO-DATE
+> Task :gradle:processResources UP-TO-DATE
+> Task :gradle:classes UP-TO-DATE
+> Task :gradle:jar UP-TO-DATE
+
+> Configure project :app
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+
+> Configure project :flutter_plugin_android_lifecycle
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+
+> Configure project :flutter_unity_widget
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+WARNING: Using flatDir2 should be avoided because it doesn't support any meta-data formats.
+
+> Configure project :gal
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+WARNING: Using flatDir2 should be avoided because it doesn't support any meta-data formats.
+
+> Configure project :in_app_purchase_android
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+WARNING: Using flatDir2 should be avoided because it doesn't support any meta-data formats.
+
+> Configure project :path_provider_android
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+WARNING: Using flatDir2 should be avoided because it doesn't support any meta-data formats.
+
+> Configure project :permission_handler_android
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+WARNING: Using flatDir2 should be avoided because it doesn't support any meta-data formats.
+
+> Configure project :share_plus
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+WARNING: Using flatDir2 should be avoided because it doesn't support any meta-data formats.
+
+> Configure project :unityLibrary
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+WARNING: Using flatDir2 should be avoided because it doesn't support any meta-data formats.
+Variant 'debug', will keep symbols in binaries for:
+  'libunity.so'
+  'libil2cpp.so'
+  'libmain.so'
+Variant 'release', symbols will be stripped from binaries.
+
+> Configure project :video_player_android
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+WARNING: Using flatDir2 should be avoided because it doesn't support any meta-data formats.
+
+> Configure project :webview_flutter_android
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+WARNING: Using flatDir2 should be avoided because it doesn't support any meta-data formats.
+
+> Configure project :unityLibrary:xrmanifest.androidlib
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+WARNING: Using flatDir2 should be avoided because it doesn't support any meta-data formats.
+
+> Task :app:DebugMinSdkCheck
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:compileFlutterBuildDebug UP-TO-DATE
+> Task :app:packJniLibsflutterBuildDebug UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:preBuild UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:preDebugBuild UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:writeDebugAarMetadata UP-TO-DATE
+> Task :flutter_unity_widget:preBuild UP-TO-DATE
+> Task :flutter_unity_widget:preDebugBuild UP-TO-DATE
+> Task :flutter_unity_widget:writeDebugAarMetadata UP-TO-DATE
+> Task :gal:preBuild UP-TO-DATE
+> Task :gal:preDebugBuild UP-TO-DATE
+> Task :gal:writeDebugAarMetadata UP-TO-DATE
+> Task :in_app_purchase_android:preBuild UP-TO-DATE
+> Task :in_app_purchase_android:preDebugBuild UP-TO-DATE
+> Task :in_app_purchase_android:writeDebugAarMetadata UP-TO-DATE
+> Task :path_provider_android:preBuild UP-TO-DATE
+> Task :path_provider_android:preDebugBuild UP-TO-DATE
+> Task :path_provider_android:writeDebugAarMetadata UP-TO-DATE
+> Task :permission_handler_android:preBuild UP-TO-DATE
+> Task :permission_handler_android:preDebugBuild UP-TO-DATE
+> Task :permission_handler_android:writeDebugAarMetadata UP-TO-DATE
+> Task :share_plus:preBuild UP-TO-DATE
+> Task :share_plus:preDebugBuild UP-TO-DATE
+> Task :share_plus:writeDebugAarMetadata UP-TO-DATE
+> Task :unityLibrary:preBuild UP-TO-DATE
+> Task :unityLibrary:preDebugBuild UP-TO-DATE
+> Task :unityLibrary:writeDebugAarMetadata UP-TO-DATE
+> Task :video_player_android:preBuild UP-TO-DATE
+> Task :video_player_android:preDebugBuild UP-TO-DATE
+> Task :video_player_android:writeDebugAarMetadata UP-TO-DATE
+> Task :webview_flutter_android:preBuild UP-TO-DATE
+> Task :webview_flutter_android:preDebugBuild UP-TO-DATE
+> Task :webview_flutter_android:writeDebugAarMetadata UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:preBuild UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:preDebugBuild UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:writeDebugAarMetadata UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:cleanMergeDebugAssets
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:mergeDebugShaders UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:compileDebugShaders NO-SOURCE
+> Task :flutter_plugin_android_lifecycle:generateDebugAssets UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:mergeDebugAssets UP-TO-DATE
+> Task :flutter_unity_widget:mergeDebugShaders UP-TO-DATE
+> Task :flutter_unity_widget:compileDebugShaders NO-SOURCE
+> Task :flutter_unity_widget:generateDebugAssets UP-TO-DATE
+> Task :flutter_unity_widget:mergeDebugAssets UP-TO-DATE
+> Task :gal:mergeDebugShaders UP-TO-DATE
+> Task :gal:compileDebugShaders NO-SOURCE
+> Task :gal:generateDebugAssets UP-TO-DATE
+> Task :gal:mergeDebugAssets UP-TO-DATE
+> Task :in_app_purchase_android:mergeDebugShaders UP-TO-DATE
+> Task :in_app_purchase_android:compileDebugShaders NO-SOURCE
+> Task :in_app_purchase_android:generateDebugAssets UP-TO-DATE
+> Task :in_app_purchase_android:mergeDebugAssets UP-TO-DATE
+> Task :path_provider_android:mergeDebugShaders UP-TO-DATE
+> Task :path_provider_android:compileDebugShaders NO-SOURCE
+> Task :path_provider_android:generateDebugAssets UP-TO-DATE
+> Task :path_provider_android:mergeDebugAssets UP-TO-DATE
+> Task :permission_handler_android:mergeDebugShaders UP-TO-DATE
+> Task :permission_handler_android:compileDebugShaders NO-SOURCE
+> Task :permission_handler_android:generateDebugAssets UP-TO-DATE
+> Task :permission_handler_android:mergeDebugAssets UP-TO-DATE
+> Task :share_plus:mergeDebugShaders UP-TO-DATE
+> Task :share_plus:compileDebugShaders NO-SOURCE
+> Task :share_plus:generateDebugAssets UP-TO-DATE
+> Task :share_plus:mergeDebugAssets UP-TO-DATE
+> Task :unityLibrary:mergeDebugShaders UP-TO-DATE
+> Task :unityLibrary:compileDebugShaders NO-SOURCE
+> Task :unityLibrary:generateDebugAssets UP-TO-DATE
+> Task :unityLibrary:mergeDebugAssets UP-TO-DATE
+> Task :video_player_android:mergeDebugShaders UP-TO-DATE
+> Task :video_player_android:compileDebugShaders NO-SOURCE
+> Task :video_player_android:generateDebugAssets UP-TO-DATE
+> Task :video_player_android:mergeDebugAssets UP-TO-DATE
+> Task :webview_flutter_android:mergeDebugShaders UP-TO-DATE
+> Task :webview_flutter_android:compileDebugShaders NO-SOURCE
+> Task :webview_flutter_android:generateDebugAssets UP-TO-DATE
+> Task :webview_flutter_android:mergeDebugAssets UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:mergeDebugShaders UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:compileDebugShaders NO-SOURCE
+> Task :unityLibrary:xrmanifest.androidlib:generateDebugAssets UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:mergeDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:copyFlutterAssetsDebug
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:generateDebugResValues UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:generateDebugResources UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:packageDebugResources UP-TO-DATE
+> Task :flutter_unity_widget:generateDebugResValues UP-TO-DATE
+> Task :flutter_unity_widget:generateDebugResources UP-TO-DATE
+> Task :flutter_unity_widget:packageDebugResources UP-TO-DATE
+> Task :gal:generateDebugResValues UP-TO-DATE
+> Task :gal:generateDebugResources UP-TO-DATE
+> Task :gal:packageDebugResources UP-TO-DATE
+> Task :in_app_purchase_android:generateDebugResValues UP-TO-DATE
+> Task :in_app_purchase_android:generateDebugResources UP-TO-DATE
+> Task :in_app_purchase_android:packageDebugResources UP-TO-DATE
+> Task :path_provider_android:generateDebugResValues UP-TO-DATE
+> Task :path_provider_android:generateDebugResources UP-TO-DATE
+> Task :path_provider_android:packageDebugResources UP-TO-DATE
+> Task :permission_handler_android:generateDebugResValues UP-TO-DATE
+> Task :permission_handler_android:generateDebugResources UP-TO-DATE
+> Task :permission_handler_android:packageDebugResources UP-TO-DATE
+> Task :share_plus:generateDebugResValues UP-TO-DATE
+> Task :share_plus:generateDebugResources UP-TO-DATE
+> Task :share_plus:packageDebugResources UP-TO-DATE
+> Task :unityLibrary:generateDebugResValues UP-TO-DATE
+> Task :unityLibrary:generateDebugResources UP-TO-DATE
+> Task :unityLibrary:packageDebugResources UP-TO-DATE
+> Task :video_player_android:generateDebugResValues UP-TO-DATE
+> Task :video_player_android:generateDebugResources UP-TO-DATE
+> Task :video_player_android:packageDebugResources UP-TO-DATE
+> Task :webview_flutter_android:generateDebugResValues UP-TO-DATE
+> Task :webview_flutter_android:generateDebugResources UP-TO-DATE
+> Task :webview_flutter_android:packageDebugResources UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:generateDebugResValues UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:generateDebugResources UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:packageDebugResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:extractDeepLinksDebug UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:processDebugManifest UP-TO-DATE
+> Task :flutter_unity_widget:extractDeepLinksDebug UP-TO-DATE
+> Task :flutter_unity_widget:processDebugManifest UP-TO-DATE
+> Task :gal:extractDeepLinksDebug UP-TO-DATE
+> Task :gal:processDebugManifest UP-TO-DATE
+> Task :in_app_purchase_android:extractDeepLinksDebug UP-TO-DATE
+> Task :in_app_purchase_android:processDebugManifest UP-TO-DATE
+> Task :path_provider_android:extractDeepLinksDebug UP-TO-DATE
+> Task :path_provider_android:processDebugManifest UP-TO-DATE
+> Task :permission_handler_android:extractDeepLinksDebug UP-TO-DATE
+> Task :permission_handler_android:processDebugManifest UP-TO-DATE
+> Task :share_plus:extractDeepLinksDebug UP-TO-DATE
+> Task :share_plus:processDebugManifest UP-TO-DATE
+> Task :unityLibrary:extractDeepLinksDebug UP-TO-DATE
+> Task :unityLibrary:processDebugManifest UP-TO-DATE
+> Task :video_player_android:extractDeepLinksDebug UP-TO-DATE
+> Task :video_player_android:processDebugManifest UP-TO-DATE
+> Task :webview_flutter_android:extractDeepLinksDebug UP-TO-DATE
+> Task :webview_flutter_android:processDebugManifest UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:extractDeepLinksDebug UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:processDebugManifest UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:outputDebugAppLinkSettings UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:compileDebugLibraryResources UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:parseDebugLocalResources UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:generateDebugRFile UP-TO-DATE
+> Task :flutter_unity_widget:compileDebugLibraryResources UP-TO-DATE
+> Task :flutter_unity_widget:parseDebugLocalResources UP-TO-DATE
+> Task :flutter_unity_widget:generateDebugRFile UP-TO-DATE
+> Task :gal:compileDebugLibraryResources UP-TO-DATE
+> Task :gal:parseDebugLocalResources UP-TO-DATE
+> Task :gal:generateDebugRFile UP-TO-DATE
+> Task :in_app_purchase_android:compileDebugLibraryResources UP-TO-DATE
+> Task :in_app_purchase_android:parseDebugLocalResources UP-TO-DATE
+> Task :in_app_purchase_android:generateDebugRFile UP-TO-DATE
+> Task :path_provider_android:compileDebugLibraryResources UP-TO-DATE
+> Task :path_provider_android:parseDebugLocalResources UP-TO-DATE
+> Task :path_provider_android:generateDebugRFile UP-TO-DATE
+> Task :permission_handler_android:compileDebugLibraryResources UP-TO-DATE
+> Task :permission_handler_android:parseDebugLocalResources UP-TO-DATE
+> Task :permission_handler_android:generateDebugRFile UP-TO-DATE
+> Task :share_plus:compileDebugLibraryResources UP-TO-DATE
+> Task :share_plus:parseDebugLocalResources UP-TO-DATE
+> Task :share_plus:generateDebugRFile UP-TO-DATE
+> Task :unityLibrary:compileDebugLibraryResources UP-TO-DATE
+> Task :unityLibrary:parseDebugLocalResources UP-TO-DATE
+> Task :unityLibrary:generateDebugRFile UP-TO-DATE
+> Task :video_player_android:compileDebugLibraryResources UP-TO-DATE
+> Task :video_player_android:parseDebugLocalResources UP-TO-DATE
+> Task :video_player_android:generateDebugRFile UP-TO-DATE
+> Task :webview_flutter_android:compileDebugLibraryResources UP-TO-DATE
+> Task :webview_flutter_android:parseDebugLocalResources UP-TO-DATE
+> Task :webview_flutter_android:generateDebugRFile UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:compileDebugLibraryResources UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:parseDebugLocalResources UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:generateDebugRFile UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:javaPreCompileDebug UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:compileDebugJavaWithJavac UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :flutter_unity_widget:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :unityLibrary:javaPreCompileDebug UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:javaPreCompileDebug UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:compileDebugJavaWithJavac NO-SOURCE
+> Task :unityLibrary:xrmanifest.androidlib:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :unityLibrary:compileDebugJavaWithJavac UP-TO-DATE
+> Task :unityLibrary:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :flutter_unity_widget:compileDebugKotlin UP-TO-DATE
+> Task :flutter_unity_widget:javaPreCompileDebug UP-TO-DATE
+> Task :flutter_unity_widget:compileDebugJavaWithJavac NO-SOURCE
+> Task :flutter_unity_widget:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :gal:javaPreCompileDebug UP-TO-DATE
+> Task :gal:compileDebugJavaWithJavac UP-TO-DATE
+> Task :gal:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :in_app_purchase_android:generateDebugBuildConfig UP-TO-DATE
+> Task :in_app_purchase_android:javaPreCompileDebug UP-TO-DATE
+> Task :in_app_purchase_android:compileDebugJavaWithJavac UP-TO-DATE
+> Task :in_app_purchase_android:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :path_provider_android:javaPreCompileDebug UP-TO-DATE
+> Task :path_provider_android:compileDebugJavaWithJavac UP-TO-DATE
+> Task :path_provider_android:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :permission_handler_android:javaPreCompileDebug UP-TO-DATE
+> Task :permission_handler_android:compileDebugJavaWithJavac UP-TO-DATE
+> Task :permission_handler_android:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :share_plus:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :share_plus:compileDebugKotlin UP-TO-DATE
+> Task :share_plus:javaPreCompileDebug UP-TO-DATE
+> Task :share_plus:compileDebugJavaWithJavac NO-SOURCE
+> Task :share_plus:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :video_player_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :video_player_android:compileDebugKotlin UP-TO-DATE
+> Task :video_player_android:javaPreCompileDebug UP-TO-DATE
+> Task :video_player_android:compileDebugJavaWithJavac UP-TO-DATE
+> Task :video_player_android:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :webview_flutter_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :webview_flutter_android:compileDebugKotlin UP-TO-DATE
+> Task :webview_flutter_android:javaPreCompileDebug UP-TO-DATE
+> Task :webview_flutter_android:compileDebugJavaWithJavac UP-TO-DATE
+> Task :webview_flutter_android:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :app:compileDebugKotlin UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:compileDebugJavaWithJavac
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :flutter_unity_widget:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :gal:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :in_app_purchase_android:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :path_provider_android:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :permission_handler_android:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :share_plus:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :video_player_android:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :webview_flutter_android:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :unityLibrary:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:dexBuilderDebug UP-TO-DATE
+> Task :app:mergeDebugGlobalSynthetics UP-TO-DATE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:processDebugJavaRes NO-SOURCE
+> Task :flutter_unity_widget:processDebugJavaRes UP-TO-DATE
+> Task :gal:processDebugJavaRes NO-SOURCE
+> Task :in_app_purchase_android:processDebugJavaRes NO-SOURCE
+> Task :path_provider_android:processDebugJavaRes NO-SOURCE
+> Task :permission_handler_android:processDebugJavaRes NO-SOURCE
+> Task :share_plus:processDebugJavaRes UP-TO-DATE
+> Task :unityLibrary:processDebugJavaRes UP-TO-DATE
+> Task :video_player_android:processDebugJavaRes UP-TO-DATE
+> Task :webview_flutter_android:processDebugJavaRes UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:processDebugJavaRes NO-SOURCE
+> Task :app:mergeDebugJavaResource UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :flutter_unity_widget:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :gal:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :in_app_purchase_android:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :path_provider_android:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :permission_handler_android:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :share_plus:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :video_player_android:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :webview_flutter_android:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :unityLibrary:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :unityLibrary:xrmanifest.androidlib:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :app:mergeProjectDexDebug UP-TO-DATE
+> Task :app:configureCMakeDebug[arm64-v8a]
+> Task :app:buildCMakeDebug[arm64-v8a]
+> Task :app:configureCMakeDebug[armeabi-v7a]
+> Task :app:buildCMakeDebug[armeabi-v7a]
+> Task :app:configureCMakeDebug[x86_64]
+> Task :app:buildCMakeDebug[x86_64]
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:mergeDebugJniLibFolders UP-TO-DATE
+> Task :flutter_plugin_android_lifecycle:mergeDebugNativeLibs NO-SOURCE
+> Task :flutter_plugin_android_lifecycle:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :flutter_unity_widget:mergeDebugJniLibFolders UP-TO-DATE
+> Task :flutter_unity_widget:mergeDebugNativeLibs NO-SOURCE
+> Task :flutter_unity_widget:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :gal:mergeDebugJniLibFolders UP-TO-DATE
+> Task :gal:mergeDebugNativeLibs NO-SOURCE
+> Task :gal:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :in_app_purchase_android:mergeDebugJniLibFolders UP-TO-DATE
+> Task :in_app_purchase_android:mergeDebugNativeLibs NO-SOURCE
+> Task :in_app_purchase_android:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :path_provider_android:mergeDebugJniLibFolders UP-TO-DATE
+> Task :path_provider_android:mergeDebugNativeLibs NO-SOURCE
+> Task :path_provider_android:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :permission_handler_android:mergeDebugJniLibFolders UP-TO-DATE
+> Task :permission_handler_android:mergeDebugNativeLibs NO-SOURCE
+> Task :permission_handler_android:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :share_plus:mergeDebugJniLibFolders UP-TO-DATE
+> Task :share_plus:mergeDebugNativeLibs NO-SOURCE
+> Task :share_plus:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :unityLibrary:configureCMakeDebug[arm64-v8a]
+> Task :unityLibrary:buildCMakeDebug[arm64-v8a]
+> Task :unityLibrary:configureCMakeDebug[armeabi-v7a]
+> Task :unityLibrary:buildCMakeDebug[armeabi-v7a]
+> Task :app:mergeLibDexDebug
+
+> Task :unityLibrary:buildIl2Cpp FAILED
+/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/src/main/Il2CppOutputProject/IL2CPP/build/deploy/il2cpp --compile-cpp --platform=Android --architecture=armv7 --outputpath=/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/src/main/jniLibs/armeabi-v7a/libil2cpp.so --baselib-directory=/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/src/main/jniStaticLibs/armeabi-v7a --incremental-g-c-time-slice=3 --configuration=Release --dotnetprofile=unityaot-linux --usymtool-path=/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/src/main/Il2CppOutputProject/usymtool --profiler-report --profiler-output-file=/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/build/il2cpp_armeabi-v7a_Release/il2cpp_conv.traceevents --print-command-line --static-lib-il2-cpp --data-folder=/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/src/main/Il2CppOutputProject/Source/il2cppOutput/data --generatedcppdir=/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/src/main/Il2CppOutputProject/Source/il2cppOutput --cachedirectory=/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/build/il2cpp_armeabi-v7a_Release/il2cpp_cache --tool-chain-path=/Applications/Unity/Hub/Editor/6000.3.9f1/PlaybackEngines/AndroidPlayer/NDK
+Starting: /Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/src/main/Il2CppOutputProject/IL2CPP/build/deploy/bee_backend/mac-arm64/bee_backend --verbose --threads=10 --ipc --dagfile="/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/build/il2cpp_armeabi-v7a_Release/il2cpp_cache/buildstate/bee.dag" --continue-on-failure --profile="/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/build/il2cpp_armeabi-v7a_Release/il2cpp_cache/buildstate/backend1.traceevents" FinalProgram
+WorkingDir: /Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary
+Rebuilding DAG because FileSignature timestamp changed: /Applications/Unity/Hub/Editor/6000.3.9f1/PlaybackEngines/AndroidPlayer/NDK/source.properties
+*** il2cpp requires additional run (0.03 seconds), 0 items updated, 0 evaluated
+ExitCode: 4 Duration: 0s62ms
+Failed: 
+Error: Internal build system error. BuildProgram exited with code 1.
+System.Exception: Android build; Android NDK path "/Applications/Unity/Hub/Editor/6000.3.9f1/PlaybackEngines/AndroidPlayer/NDK" provided to the build system through the command line argument doesn't have source.properties file
+   at Bee.Toolchain.Android.AndroidNdkLocator.UseSpecific(NPath path) in /Users/bokken/build/output/unity/unity/Tools/Bee/Platforms/Android/Bee.Toolchain.Android/AndroidNdkLocator.cs:line 39
+   at Unity.IL2CPP.Bee.BuildLogic.Android.AndroidBuildLogic.UserAvailableToolchainFor(Architecture architecture, NPath toolChainPath, NPath sysRootPath, Boolean targetIsSimulator)
+   at Unity.IL2CPP.Bee.IL2CPPExeCompileCppBuildProgram.BuildProgram.Main(String[] args, String currentDirectory) in /Users/bokken/build/output/unity/il2cpp/Unity.IL2CPP.Bee.IL2CPPExeCompileCppBuildProgram/BuildProgram.cs:line 87
+   at Unity.IL2CPP.Compile.InProcessBuildProgram.StartImpl(String workingDirectory, String[] arguments, Dictionary`2 envVars) in /Users/bokken/build/output/unity/il2cpp/Unity.IL2CPP.Compile/InProcessBuildProgram.cs:line 39
+
+Unity.IL2CPP.Compile.CompileFailedException: Failed: 
+Error: Internal build system error. BuildProgram exited with code 1.
+System.Exception: Android build; Android NDK path "/Applications/Unity/Hub/Editor/6000.3.9f1/PlaybackEngines/AndroidPlayer/NDK" provided to the build system through the command line argument doesn't have source.properties file
+   at Bee.Toolchain.Android.AndroidNdkLocator.UseSpecific(NPath path) in /Users/bokken/build/output/unity/unity/Tools/Bee/Platforms/Android/Bee.Toolchain.Android/AndroidNdkLocator.cs:line 39
+   at Unity.IL2CPP.Bee.BuildLogic.Android.AndroidBuildLogic.UserAvailableToolchainFor(Architecture architecture, NPath toolChainPath, NPath sysRootPath, Boolean targetIsSimulator)
+   at Unity.IL2CPP.Bee.IL2CPPExeCompileCppBuildProgram.BuildProgram.Main(String[] args, String currentDirectory) in /Users/bokken/build/output/unity/il2cpp/Unity.IL2CPP.Bee.IL2CPPExeCompileCppBuildProgram/BuildProgram.cs:line 87
+   at Unity.IL2CPP.Compile.InProcessBuildProgram.StartImpl(String workingDirectory, String[] arguments, Dictionary`2 envVars) in /Users/bokken/build/output/unity/il2cpp/Unity.IL2CPP.Compile/InProcessBuildProgram.cs:line 39
+
+   at Unity.IL2CPP.Compile.CompilationDriver.Run(TinyProfiler2 tinyProfiler, Il2CppCommandLineArguments il2CppCommandLineArguments, String il2CppInvocationString, String directoryHoldingIl2Cpp, String distributionDirectory) in /Users/bokken/build/output/unity/il2cpp/Unity.IL2CPP.Compile/CompilationDriver.cs:line 62
+   at Program.<Main>$(String[] args) in /Users/bokken/build/output/unity/il2cpp/il2cpp-compile/Program.cs:line 26
+
+
+Error: il2cpp.Compilation.BuilderFailedException: Build failed :
+ Starting: /Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/src/main/Il2CppOutputProject/IL2CPP/build/deploy/bee_backend/mac-arm64/bee_backend --verbose --threads=10 --ipc --dagfile="/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/build/il2cpp_armeabi-v7a_Release/il2cpp_cache/buildstate/bee.dag" --continue-on-failure --profile="/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/build/il2cpp_armeabi-v7a_Release/il2cpp_cache/buildstate/backend1.traceevents" FinalProgram
+WorkingDir: /Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary
+Rebuilding DAG because FileSignature timestamp changed: /Applications/Unity/Hub/Editor/6000.3.9f1/PlaybackEngines/AndroidPlayer/NDK/source.properties
+*** il2cpp requires additional run (0.03 seconds), 0 items updated, 0 evaluated
+ExitCode: 4 Duration: 0s62ms
+Failed: 
+Error: Internal build system error. BuildProgram exited with code 1.
+System.Exception: Android build; Android NDK path "/Applications/Unity/Hub/Editor/6000.3.9f1/PlaybackEngines/AndroidPlayer/NDK" provided to the build system through the command line argument doesn't have source.properties file
+   at Bee.Toolchain.Android.AndroidNdkLocator.UseSpecific(NPath path) in /Users/bokken/build/output/unity/unity/Tools/Bee/Platforms/Android/Bee.Toolchain.Android/AndroidNdkLocator.cs:line 39
+   at Unity.IL2CPP.Bee.BuildLogic.Android.AndroidBuildLogic.UserAvailableToolchainFor(Architecture architecture, NPath toolChainPath, NPath sysRootPath, Boolean targetIsSimulator)
+   at Unity.IL2CPP.Bee.IL2CPPExeCompileCppBuildProgram.BuildProgram.Main(String[] args, String currentDirectory) in /Users/bokken/build/output/unity/il2cpp/Unity.IL2CPP.Bee.IL2CPPExeCompileCppBuildProgram/BuildProgram.cs:line 87
+   at Unity.IL2CPP.Compile.InProcessBuildProgram.StartImpl(String workingDirectory, String[] arguments, Dictionary`2 envVars) in /Users/bokken/build/output/unity/il2cpp/Unity.IL2CPP.Compile/InProcessBuildProgram.cs:line 39
+
+Unity.IL2CPP.Compile.CompileFailedException: Failed: 
+Error: Internal build system error. BuildProgram exited with code 1.
+System.Exception: Android build; Android NDK path "/Applications/Unity/Hub/Editor/6000.3.9f1/PlaybackEngines/AndroidPlayer/NDK" provided to the build system through the command line argument doesn't have source.properties file
+   at Bee.Toolchain.Android.AndroidNdkLocator.UseSpecific(NPath path) in /Users/bokken/build/output/unity/unity/Tools/Bee/Platforms/Android/Bee.Toolchain.Android/AndroidNdkLocator.cs:line 39
+   at Unity.IL2CPP.Bee.BuildLogic.Android.AndroidBuildLogic.UserAvailableToolchainFor(Architecture architecture, NPath toolChainPath, NPath sysRootPath, Boolean targetIsSimulator)
+   at Unity.IL2CPP.Bee.IL2CPPExeCompileCppBuildProgram.BuildProgram.Main(String[] args, String currentDirectory) in /Users/bokken/build/output/unity/il2cpp/Unity.IL2CPP.Bee.IL2CPPExeCompileCppBuildProgram/BuildProgram.cs:line 87
+   at Unity.IL2CPP.Compile.InProcessBuildProgram.StartImpl(String workingDirectory, String[] arguments, Dictionary`2 envVars) in /Users/bokken/build/output/unity/il2cpp/Unity.IL2CPP.Compile/InProcessBuildProgram.cs:line 39
+
+   at Unity.IL2CPP.Compile.CompilationDriver.Run(TinyProfiler2 tinyProfiler, Il2CppCommandLineArguments il2CppCommandLineArguments, String il2CppInvocationString, String directoryHoldingIl2Cpp, String distributionDirectory) in /Users/bokken/build/output/unity/il2cpp/Unity.IL2CPP.Compile/CompilationDriver.cs:line 62
+   at Program.<Main>$(String[] args) in /Users/bokken/build/output/unity/il2cpp/il2cpp-compile/Program.cs:line 26
+
+
+
+
+   at il2cpp.Compilation.CompilationDriver.RunOutOfProcess(TinyProfiler2 tinyProfiler, Il2CppCommandLineArguments il2CppCommandLineArguments) in /Users/bokken/build/output/unity/il2cpp/il2cpp/Compilation/CompilationDriver.cs:line 97
+   at il2cpp.Program.DoRun(TinyProfiler2 tinyProfiler, String[] args, Il2CppCommandLineArguments il2CppCommandLineArguments, Boolean throwExceptions) in /Users/bokken/build/output/unity/il2cpp/il2cpp/Program.cs:line 269
+
+
+
+[Incubating] Problems report is available at: file:///Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Build file '/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/build.gradle' line: 208
+
+* What went wrong:
+Execution failed for task ':unityLibrary:buildIl2Cpp'.
+> Command execution failed with exit code: 4
+  Working Directory: /Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary
+  Environment Variables:
+   - ANDROID_SDK_ROOT = /Applications/Unity/Hub/Editor/6000.3.9f1/PlaybackEngines/AndroidPlayer/SDK
+   - ANDROID_NDK_ROOT = /Applications/Unity/Hub/Editor/6000.3.9f1/PlaybackEngines/AndroidPlayer/NDK
+   - NDK_ROOT = /Applications/Unity/Hub/Editor/6000.3.9f1/PlaybackEngines/AndroidPlayer/NDK
+   - ANDROID_NDK_HOME = /Applications/Unity/Hub/Editor/6000.3.9f1/PlaybackEngines/AndroidPlayer/NDK
+  Command Line:
+  /Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/src/main/Il2CppOutputProject/IL2CPP/build/deploy/il2cpp --compile-cpp --platform=Android --architecture=armv7 --outputpath=/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/src/main/jniLibs/armeabi-v7a/libil2cpp.so --baselib-directory=/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/src/main/jniStaticLibs/armeabi-v7a --incremental-g-c-time-slice=3 --configuration=Release --dotnetprofile=unityaot-linux --usymtool-path=/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/src/main/Il2CppOutputProject/usymtool --profiler-report --profiler-output-file=/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/build/il2cpp_armeabi-v7a_Release/il2cpp_conv.traceevents --print-command-line --static-lib-il2-cpp --data-folder=/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/src/main/Il2CppOutputProject/Source/il2cppOutput/data --generatedcppdir=/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/src/main/Il2CppOutputProject/Source/il2cppOutput --cachedirectory=/Users/ducmanh/.gemini/antigravity/scratch/bug_prank_ar/android/unityLibrary/unityLibrary/build/il2cpp_armeabi-v7a_Release/il2cpp_cache --tool-chain-path=/Applications/Unity/Hub/Editor/6000.3.9f1/PlaybackEngines/AndroidPlayer/NDK
+
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 2s
+247 actionable tasks: 17 executed, 230 up-to-date
